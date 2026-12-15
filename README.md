@@ -8,9 +8,13 @@ The project primarily focuses on the Labrador Sea and its relationship with the 
 Research Objectives
 
 -Investigate interannual variability in Mixed Layer Depth (MLD).
+
 -Identify dominant physical factors influencing ocean convection.
+
 -Investigate the relationship between ocean convection and AMOC strength.
+
 -Evaluate machine learning methods for oceanographic analysis and prediction.
+
 -Investigate long-term trends in ocean circulation.
 
 Dataset
