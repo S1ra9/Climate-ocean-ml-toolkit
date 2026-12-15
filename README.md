@@ -18,10 +18,15 @@ Research Objectives
 -Investigate long-term trends in ocean circulation.
 
 Dataset
+
   The research uses climate model and oceanographic datasets, including:
+  
 -CESM2-WACCM
+
 -CMIP6
+
 -GLORYS12V1 Ocean Reanalysis
+
 
 The primary study region is the Labrador Sea in the North Atlantic Ocean.
 
